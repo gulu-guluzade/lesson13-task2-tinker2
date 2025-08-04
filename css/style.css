@@ -1,4 +1,4 @@
-/* ***** Reset ***** */
+/* ********** Reset ********** */
 * {
   margin: 0;
   padding: 0;
@@ -6,4 +6,85 @@
   outline: none;
   text-decoration: none;
   list-style-type: none;
+}
+
+.container {
+  max-width: 1170px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+}
+
+a {
+  color: inherit;
+}
+
+/* ********** Header ********** */
+header {
+  background: url("../images/bc-img.jpg") center no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+.header__inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.header__intro {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__title--color-orange {
+  color: #ec7b12;
+}
+.header__title--color-sea {
+  color: #7fcdff;
+  margin-right: 10px;
+}
+
+.header__title--color-white {
+  font-weight: normal;
+}
+
+.header__description {
+  text-align: justify;
+  max-width: 600px;
+  margin: 20px 0 40px;
+}
+
+.header__btn {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: #000000;
+  border-radius: 40px;
 }
